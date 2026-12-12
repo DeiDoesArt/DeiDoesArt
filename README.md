@@ -1,5 +1,5 @@
 <p align="center">
-wip atm!!! come back soon
+wip atm!!!
 
 <p align="center">
 ‍
@@ -16,19 +16,17 @@ wip atm!!! come back soon
 
 
 <p align="center">
-${\textsf{\color{#558871FF}" ᴅₒ ᵧₒᵤ 𝔀ₐₙₙₐ ♭ₑ ₙₒᵣₘₐₗ? ᴅₒ ᵧₒᵤ 𝔀ₐₙₙₐ ♭ₑ ⱼᵤₛₜ ₗᵢₖₑ ₑᵥₑᵣᵧₒₙₑ ₑₗₛₑ?"
-}}$
+${\textsf{\color{#558871FF}" 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘯𝘰𝘳𝘮𝘢𝘭? 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘫𝘶𝘴𝘵 𝘭𝘪𝘬𝘦 𝘦𝘷𝘦𝘳𝘺𝘰𝘯𝘦 𝘦𝘭𝘴𝘦?}}$
   
   <p align="center">
-${\textsf{\color{#558871FF}" ᵦₑᵢₙ𝑔 ₐ ᵳᵣₑₐₖ ᵢₛ ₜₕₑ ♭ₑₛₜ. ᵢ'ₘ ₐ ᵳᵣₑₐₖ. "
-}}$
+${\textsf{\color{#558871FF}𝘉𝘦𝘪𝘯𝘨 𝘢 𝘧𝘳𝘦𝘢𝘬 𝘪𝘴 𝘵𝘩𝘦 𝘣𝘦𝘴𝘵. 𝘐'𝘮 𝘢 𝘧𝘳𝘦𝘢𝘬. "}}$
 
 <p align="center">
 ️
 <p align="center">
 ️
 <p align="center">
-<img src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif"/>
+<img width="330" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
 
 <p align="center">
 ️
