@@ -6,7 +6,6 @@ ${\textsf{\color{#A6C5AFFF}★ 𝘢𝘭𝘸𝘢𝘺𝘴 𝘴𝘦𝘮𝘪-𝘰�
 
 <p align="center">
 ${\textsf{\color{#719AAEFF}★ 𝘔𝘶𝘭𝘵𝘪𝘧𝘢𝘯𝘥𝘰𝘮 !!}}$
-<img src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif"/>
 
 <p align="center">
 ${\textsf{\color{#7181BBFF}★ int, c+h enc! (𝘰𝘳: 𝘸2𝘪, 𝘥𝘯𝘪𝘶𝘧)}}$
@@ -20,9 +19,14 @@ ${\textsf{\color{#7181BBFF}★ int, c+h enc! (𝘰𝘳: 𝘸2𝘪, 𝘥𝘯𝘪�
 
 <p align="center">
 ️
-
 <p align="center">
 ▄︻デ▄═━一  💥
+
+<p align="center">
+️
+<p align="center">
+️
+<img width="100" alt="990" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
 
 <p align="center">
 ️
