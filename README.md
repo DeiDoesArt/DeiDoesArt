@@ -1,12 +1,12 @@
 <p align="center">
-<img width="1074" height="285" alt="8082" src="https://github.com/user-attachments/assets/bcd6a46d-6741-4803-bd50-ec9da04bf8b5" />
-
+<img width="1074" alt="8082" src="https://github.com/user-attachments/assets/bcd6a46d-6741-4803-bd50-ec9da04bf8b5" />
 
 <p align="center">
 ▄︻デ▄═━一  💥
 
 <p align="center">
 ️
+
 <p align="center">
 ${\textsf{\color{#558871FF}" 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘯𝘰𝘳𝘮𝘢𝘭? 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘫𝘶𝘴𝘵 𝘭𝘪𝘬𝘦 𝘦𝘷𝘦𝘳𝘺𝘰𝘯𝘦 𝘦𝘭𝘴𝘦?}}$
   
@@ -23,7 +23,3 @@ ${\textsf{\color{#558871FF}𝘉𝘦𝘪𝘯𝘨 𝘢 𝘧𝘳𝘦𝘢𝘬 𝘪�
 
 <p align="center">
 ️
-<p align="center">
-️
-<p align="center">
-omg this is so bare
