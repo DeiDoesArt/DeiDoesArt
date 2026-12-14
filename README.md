@@ -26,10 +26,6 @@ ${\textsf{\color{#7181BBFF}★ int, c+h enc! (𝘰𝘳: 𝘸2𝘪, 𝘥𝘯𝘪�
 ️
 <p align="center">
 ️
-<img width="100" alt="990" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
-
-<p align="center">
-️
 <p align="center">
 ${\textsf{\color{#9FC0B2FF}" 𝗗𝗼 𝘆𝗼𝘂 𝘄𝗮𝗻𝗻𝗮 𝗯𝗲 𝗻𝗼𝗿𝗺𝗮𝗹? 𝗗𝗼 𝘆𝗼𝘂 𝘄𝗮𝗻𝗻𝗮 𝗯𝗲 𝗷𝘂𝘀𝘁 𝗹𝗶𝗸𝗲 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗲𝗹𝘀𝗲?}}$
   
