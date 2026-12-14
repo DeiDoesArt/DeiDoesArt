@@ -14,9 +14,7 @@ ${\textsf{\color{#558871FF}" 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦
 ${\textsf{\color{#558871FF}𝘉𝘦𝘪𝘯𝘨 𝘢 𝘧𝘳𝘦𝘢𝘬 𝘪𝘴 𝘵𝘩𝘦 𝘣𝘦𝘴𝘵. 𝘐'𝘮 𝘢 𝘧𝘳𝘦𝘢𝘬. "}}$
 
 <p align="center">
-️<img width="1000" alt="8057" src="https://github.com/user-attachments/assets/78460469-da29-49ba-8f62-cf908d0eea08" />
-
-<img width="1074" height="889" alt="8083" src="https://github.com/user-attachments/assets/146372a6-8607-4ba5-afe5-889f10e3ab6c" />
+️<img width="1000" alt="8083" src="https://github.com/user-attachments/assets/146372a6-8607-4ba5-afe5-889f10e3ab6c" />
 
 
 <p align="center">
