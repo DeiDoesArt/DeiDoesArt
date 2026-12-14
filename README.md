@@ -9,12 +9,12 @@ ${\textsf{\color{#558871FF}𝘉𝘦𝘪𝘯𝘨 𝘢 𝘧𝘳𝘦𝘢𝘬 𝘪�
 <p align="center">
 ️
 <p align="center">
-️<img width="1074" height="889" alt="8057" src="https://github.com/user-attachments/assets/78460469-da29-49ba-8f62-cf908d0eea08" />
+️<img width="1030" alt="8057" src="https://github.com/user-attachments/assets/78460469-da29-49ba-8f62-cf908d0eea08" />
 
 ——★
 
 <p align="center">
-<img width="270" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
+<img width="130" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
 
 
 <p align="center">
