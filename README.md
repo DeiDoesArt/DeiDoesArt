@@ -2,7 +2,7 @@
 <img width="800" alt="800" src="https://github.com/user-attachments/assets/bcd6a46d-6741-4803-bd50-ec9da04bf8b5" />
 
 <p align="center">
-️<img width="1000" alt="8083" src="https://github.com/user-attachments/assets/146372a6-8607-4ba5-afe5-889f10e3ab6c" />
+️<img width="1030" alt="8083" src="https://github.com/user-attachments/assets/146372a6-8607-4ba5-afe5-889f10e3ab6c" />
 
 <p align="center">
 <img width="130" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
