@@ -1,20 +1,5 @@
 <p align="center">
-wip atm!!!
-
-<p align="center">
-‍
-<p align="center">
-‍
-
-<p align="center">
 ▄︻デ▄═━一  💥
-<p align="center">
-‍
-
-<p align="center">
-‍
-
-
 <p align="center">
 ${\textsf{\color{#558871FF}" 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘯𝘰𝘳𝘮𝘢𝘭? 𝘋𝘰 𝘺𝘰𝘶 𝘸𝘢𝘯𝘯𝘢 𝘣𝘦 𝘫𝘶𝘴𝘵 𝘭𝘪𝘬𝘦 𝘦𝘷𝘦𝘳𝘺𝘰𝘯𝘦 𝘦𝘭𝘴𝘦?}}$
   
@@ -24,15 +9,12 @@ ${\textsf{\color{#558871FF}𝘉𝘦𝘪𝘯𝘨 𝘢 𝘧𝘳𝘦𝘢𝘬 𝘪�
 <p align="center">
 ️
 <p align="center">
-  .
-
-<p align="center">
 ️<img width="1074" height="889" alt="8057" src="https://github.com/user-attachments/assets/78460469-da29-49ba-8f62-cf908d0eea08" />
 
 ——★
 
 <p align="center">
-<img width="330" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
+<img width="270" alt="45" src="https://i.pinimg.com/originals/f8/29/ed/f829edd1669d0c6e98e06448f956c5cf.gif" />
 
 
 <p align="center">
