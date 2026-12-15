@@ -16,12 +16,17 @@ ${\textsf{\color{#7181BBFF}★ 𝙞𝙣𝙩❟ 𝙘+𝙝 𝙚𝙣𝙘! (𝘰𝘳
 <img width="1065" alt="8085" src="https://github.com/user-attachments/assets/c5443bf2-31d4-4cf3-a447-f8510c430e1f" />
 
 <p align="center">
-️
-<p align="center">
-▄︻デ▄═━一  💥
+${\textsf{\color{#557792FF}sign my new ata!!}}$
 
 <p align="center">
-️
+${\textsf{\color{#557792FF}⡞⠳⣄⣀⣠⠞⢷ ֹ}}$
+
+<p align="center">
+<a href="https://deidoesart.atabook.org/"><img width="360" alt="8179" src="https://github.com/user-attachments/assets/9bc37bd5-788a-49fe-aff0-6858c2e73807" alt="description"></a>
+
+<p align="center">
+▄︻デ▄═━一  💥
+  
 <p align="center">
 ${\textsf{\color{#9FC0B2FF}" 𝗗𝗼 𝘆𝗼𝘂 𝘄𝗮𝗻𝗻𝗮 𝗯𝗲 𝗻𝗼𝗿𝗺𝗮𝗹? 𝗗𝗼 𝘆𝗼𝘂 𝘄𝗮𝗻𝗻𝗮 𝗯𝗲 𝗷𝘂𝘀𝘁 𝗹𝗶𝗸𝗲 𝗲𝘃𝗲𝗿𝘆𝗼𝗻𝗲 𝗲𝗹𝘀𝗲?}}$
   
